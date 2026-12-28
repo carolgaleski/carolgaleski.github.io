@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carol Galeski · QA Engineer</title>
+<meta name="claude:search" content="Landing page de portfólio de uma Quality Assurance Engineer, com estética retrô de escritório anos 80. Uma bonequinha em pixel art sai de um computador antigo para caçar uma joaninha com uma lupa. Tem ficha técnica com competências, experiências em pastas de arquivo que abrem ao passar o mouse, terminal de projetos e contato com a bonequinha meditando entre borboletas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{color-scheme:dark;--bg:#1B2729;--ink:#EADCFF;--pink:#F6D3F7;--lilac:#D7BFFF;--muted:#A9BDB8;--dark:#14171A;--teal:#1F4A44;--kraft:#E3D3AE;--kraft2:#C9B68E;--fold:#A8956C;--paper:#F6F1E4;--card:#E6DEC9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img.px{image-rendering:pixelated;display:block}
+section{position:relative;max-width:1180px;margin:0 auto;padding:72px 24px}
+h2.title{font:800 clamp(40px,6vw,64px)/1 Archivo,sans-serif;color:var(--lilac);margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.blobs{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.blobs span{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+.blobs span:nth-child(1){width:420px;height:380px;left:-160px;top:-80px;background:radial-gradient(circle at 60% 60%,#7b6be0,#c79ad8 55%,transparent 70%)}
+.blobs span:nth-child(2){width:460px;height:420px;right:-180px;bottom:-140px;background:radial-gradient(circle at 40% 40%,#e9a08f,#b48fc9 55%,transparent 70%)}
+.blobs span:nth-child(3){width:320px;height:300px;left:-140px;bottom:-120px;background:radial-gradient(circle,#4f8fc0,transparent 70%);opacity:.35}
+header{position:sticky;top:0;z-index:10;background:linear-gradient(rgba(27,39,41,.92) 65%,rgba(27,39,41,0))}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;padding:18px 16px}
+nav a{font:500 16px/1 Archivo,sans-serif;letter-spacing:.04em;color:#F2F2F2;text-decoration:none;padding:13px 26px;border-radius:999px;transition:background .2s,color .2s}
+nav a:hover{color:var(--pink)}
+nav a.on{background:var(--pink);color:var(--dark);font-weight:700}
+nav a:focus-visible,button:focus-visible,.btn:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
+@media(max-width:600px){nav{gap:0;padding:12px 8px;flex-wrap:nowrap}nav a{padding:11px 9px;font-size:13px;letter-spacing:.02em}}
+</style>
+<div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+<header>
+<nav aria-label="Seções">
+<a href="#sobre">SOBRE</a>
+<a href="#experiencia">EXPERIÊNCIA</a>
+<a href="#projetos">PROJETOS</a>
+<a href="#contato">CONTATO</a>
+</nav>
+</header>
+
+<main>
+
+<style>
+#home{min-height:calc(100vh - 80px);display:flex;flex-direction:column;justify-content:center;gap:48px;padding-top:24px}
+.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:24px}
+.crt{background:none;border:0;padding:0;cursor:pointer;justify-self:center;width:min(100%,600px)}
+.crt img{width:100%;height:auto}
+.name{font:800 clamp(64px,10vw,150px)/.92 Archivo,sans-serif;color:var(--pink);text-align:right;margin:0}
+.role{font:400 clamp(26px,3.4vw,46px)/1 'Bebas Neue',sans-serif;color:var(--pink);text-align:right;margin:24px 0 0;letter-spacing:.01em}
+.marquee{overflow:hidden;width:100%;border-block:1px solid rgba(215,191,255,.18);padding:14px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:roll 32s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{font:400 clamp(22px,2.4vw,32px)/1 'Bebas Neue',sans-serif;color:#F2F2F2;white-space:nowrap;padding:0 22px;display:flex;align-items:center;gap:44px}
+.track b{color:var(--lilac);font-weight:400}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{width:auto;flex-wrap:wrap;justify-content:center}.track span+span{display:none}.track span{white-space:normal;flex-wrap:wrap;justify-content:center;gap:12px 22px}}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.name,.role{text-align:center}}
+@media(max-width:600px){section{padding:48px 18px}#home{min-height:auto;gap:36px;padding-top:12px}.texto{font-size:17px}.cotidiano{text-align:left}.ficha .id img{width:110px;height:147px}.row .lbl{flex-basis:100%}}
+</style>
+<section id="home" aria-label="Início">
+<div class="hero">
+<button class="crt" id="crtBtn" type="button" aria-label="Fazer a bonequinha sair do computador" aria-pressed="false">
+<img class="px" id="crt" src="home-4.png" width="144" height="120" alt="Computador retrô em pixel art com a Carol na tela segurando uma lupa e uma joaninha na moldura do monitor.">
+</button>
+<div>
+<h1 class="name">Carol<br>Galeski</h1>
+<p class="role">Quality Assurance Engineer</p>
+</div>
+</div>
+<div class="marquee" role="img" aria-label="QA Engineer, Software Test Engineer, Test Automation, API e Manual Testing, Product Mindset">
+<div class="track" aria-hidden="true">
+<span>QA ENGINEER <b>✦</b> SOFTWARE TEST ENGINEER <b>✦</b> TEST AUTOMATION <b>✦</b> API &amp; MANUAL TESTING <b>✦</b> PRODUCT MINDSET <b>✦</b></span>
+<span>QA ENGINEER <b>✦</b> SOFTWARE TEST ENGINEER <b>✦</b> TEST AUTOMATION <b>✦</b> API &amp; MANUAL TESTING <b>✦</b> PRODUCT MINDSET <b>✦</b></span>
+</div>
+</div>
+</section>
+
+<style>
+.sobre{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.ficha{flex:1 1 600px;background:var(--card);color:#1F2423;border-radius:6px;box-shadow:0 0 0 1px #B9AE93,8px 8px 0 #0F1718;overflow:hidden}
+.ficha .top{background:var(--teal);color:var(--card);font:500 12px/1 'IBM Plex Mono',monospace;letter-spacing:.12em;padding:14px 20px;display:flex;justify-content:space-between}
+.ficha .id{padding:24px 20px 20px;display:flex;flex-wrap:wrap;gap:20px 28px}
+.ficha .id img{width:132px;height:176px;border:3px solid #1F2423;background:#122C30}
+.ficha dl{margin:0;flex:1 1 300px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;align-content:start}
+.ficha dt,.lbl{font:400 10px/1.3 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#5A5E57;text-transform:uppercase}
+.ficha dd{margin:2px 0 0;font-weight:600;font-size:14px;line-height:1.35}
+.comp{border-top:1px dashed #9C9176;padding:18px 20px 16px}
+.comp h3{font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;color:var(--teal);margin:0 0 6px}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 0;border-bottom:1px solid #CFC4A8}
+.row .lbl{flex:0 0 150px}
+.tags{flex:1 1 300px;display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;font-weight:500;line-height:1.4;border-radius:999px;padding:4px 12px;background:var(--teal);color:#F2F2F2}
+.texto{flex:1 1 380px;display:flex;flex-direction:column;gap:20px;font-size:19px;padding-top:8px}
+.texto p{margin:0}
+.cotidiano{border-top:1px solid #4A5E5F;padding-top:24px;font:400 clamp(22px,2.2vw,28px)/1.15 'Bebas Neue',sans-serif;color:#F2F2F2;text-align:right;letter-spacing:.01em}
+</style>
+<section id="sobre">
+<h2 class="sr">Sobre</h2>
+<div class="sobre">
+<article class="ficha" aria-label="Ficha técnica">
+<div class="top"><span>FICHA TÉCNICA</span><span>Nº 0042</span></div>
+<div class="id">
+<img class="px" src="ficha-3x4.png" width="42" height="56" alt="Foto 3x4 em pixel art da Carol, de óculos e franja">
+<dl>
+<div><dt>Nome</dt><dd>Carol Galeski</dd></div>
+<div><dt>Cargo</dt><dd>Quality Assurance Engineer</dd></div>
+<div><dt>Departamento</dt><dd>Qualidade de Software</dd></div>
+<div><dt>Na área desde</dt><dd>Maio de 2022</dd></div>
+<div><dt>Formação</dt><dd>ADS · UFPR</dd></div>
+<div><dt>Pós</dt><dd>MBA Eng. de Software · UTFPR</dd></div>
+<div><dt>Idioma</dt><dd>Inglês avançado (C1)</dd></div>
+</dl>
+</div>
+<div class="comp">
+<h3>COMPETÊNCIAS REGISTRADAS</h3>
+<div id="comp"></div>
+</div>
+</article>
+<div class="texto">
+<p>Oiê! Meu nome é Carol, sou formada em Análise e Desenvolvimento de Sistemas pela UFPR e faço MBA em Engenharia de Software na UTFPR. Trabalho com Qualidade de Software desde 2022.</p>
+<p>Meu foco é garantir a qualidade de ponta a ponta: da definição da estratégia de testes até a entrada em produção. Hoje atuo em projetos do setor financeiro, com testes de API e automação E2E.</p>
+<p>Gosto de estar perto do cliente e do produto: questiono requisitos, escrevo critérios de aceite e penso em qualidade antes da primeira linha de código.</p>
+<p class="cotidiano">No meu cotidiano, tenho vivência com testes de API, E2E, regressão, integração, manual, automatizado, exploratório e mobile.</p>
+</div>
+</div>
+</section>
+
+<style>
+.headrow{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:1px solid #4A5E5F;padding-bottom:16px}
+.hint{font:400 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.1em;color:var(--muted)}
+.folders{display:flex;flex-wrap:wrap;justify-content:center;gap:48px 32px;padding-top:230px}
+.folder{position:relative;width:340px;height:300px;flex:0 0 340px;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .32s}
+.folder .tab{position:absolute;left:0;top:0;width:150px;height:40px;background:var(--kraft2);border-radius:10px 10px 0 0;box-shadow:inset 0 0 0 1px var(--fold);padding:10px 14px;font:400 11px/1 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#3B3426}
+.folder .back{position:absolute;inset:32px 0 0;background:var(--kraft2);border-radius:0 10px 10px 10px;box-shadow:inset 0 0 0 1px var(--fold)}
+.paper{position:absolute;left:18px;right:18px;top:46px;height:250px;border-radius:4px;box-shadow:0 0 0 1px #D9CFB5,0 6px 14px rgba(0,0,0,.18);padding:18px 18px 0;background:repeating-linear-gradient(var(--paper) 0 25px,#E4DCC7 25px 26px);transition:transform .38s cubic-bezier(.2,.8,.2,1)}
+.paper .lbl{color:#7A3E5E;margin-bottom:8px}
+.paper p{margin:0;font-size:14px;line-height:26px;color:#1F2423}
+.front{position:absolute;left:-6px;right:-6px;bottom:0;height:196px;background:var(--kraft);border:1px solid var(--fold);border-radius:12px;box-shadow:0 10px 0 #0F1718;cursor:pointer;text-align:left;padding:22px 24px;display:flex;flex-direction:column;gap:6px;font:inherit;color:#1F2423}
+.front .co{font:800 30px/1.05 Archivo,sans-serif}
+.front .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;width:100%}
+.front .per{font:400 12px/1 'IBM Plex Mono',monospace;letter-spacing:.08em;background:var(--teal);color:#F1EBDA;border-radius:4px;padding:6px 10px}
+.folder:hover,.folder:has(.front:focus-visible),.folder.open{transform:translateY(-8px)}
+.folder:hover .paper,.folder:has(.front:focus-visible) .paper,.folder.open .paper{transform:translateY(-196px)}
+@media(max-width:760px){.folders{padding-top:28px;gap:36px}.folder{flex:1 1 100%;width:100%;max-width:360px;transition:transform .32s cubic-bezier(.2,.8,.2,1),margin .38s cubic-bezier(.2,.8,.2,1)}.folder.open,.folder:has(.front:focus-visible){margin-top:196px}}
+@media (hover:hover){.folders:has(.folder:hover) .folder:not(:hover){opacity:.5}}
+</style>
+<section id="experiencia">
+<div class="headrow"><h2 class="title">Arquivo</h2><span class="hint">PASSE O MOUSE OU TOQUE PARA ABRIR</span></div>
+<div class="folders" id="folders"></div>
+</section>
+
+<style>
+.proj{display:flex;justify-content:center;padding-top:40px}
+.term{position:relative;width:min(100%,520px)}
+.term img{width:100%;height:auto}
+.screen{position:absolute;left:13.27%;top:8.11%;width:73.47%;height:49.55%;padding:7% 8%;font:400 clamp(16px,3.2vw,28px)/1.25 VT323,monospace;color:#9FE3D0;text-shadow:0 0 6px rgba(159,227,208,.55)}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<section id="projetos">
+<div class="headrow"><h2 class="title">Projetos</h2><span class="hint">EM BREVE</span></div>
+<div class="proj">
+<div class="term">
+<img class="px" src="projetos-computador.png" width="98" height="111" alt="">
+<div class="screen" role="status"><span id="typed">&gt; projetos em desenvolvimento...</span><span class="cur" aria-hidden="true">█</span></div>
+</div>
+</div>
+</section>
+
+<style>
+.contato{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:40px;min-height:70vh}
+.zen{position:relative;justify-self:center;width:min(100%,360px);aspect-ratio:1/1.15;display:flex;align-items:flex-end;justify-content:center}
+.zen img{width:62%;height:auto;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.bf{position:absolute;width:36px;height:24px;background:url(borboleta.png) 0 0/72px 24px no-repeat;image-rendering:pixelated;animation:flap .5s steps(1) infinite,drift 9s ease-in-out infinite alternate}
+.bf:nth-of-type(1){left:6%;top:18%}
+.bf:nth-of-type(2){right:4%;top:6%;animation-delay:.2s,-3s;animation-duration:.45s,11s}
+.bf:nth-of-type(3){right:12%;top:46%;width:27px;height:18px;background-size:54px 18px;animation-name:flapS,drift;animation-delay:.1s,-6s}
+@keyframes flap{50%{background-position:-36px 0}}
+@keyframes flapS{50%{background-position:-27px 0}}
+@keyframes drift{0%{translate:0 0}33%{translate:24px -18px}66%{translate:-10px -34px}100%{translate:18px -8px}}
+.cta{font:800 clamp(44px,6.4vw,92px)/1 Archivo,sans-serif;color:var(--pink);text-align:right;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:16px;justify-content:flex-end;margin-top:48px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 30px;border-radius:999px;background:var(--pink);color:var(--dark);font:700 18px/1 Archivo,sans-serif;letter-spacing:.04em;text-decoration:none;transition:transform .2s,background .2s}
+.btn i{font-size:22px}
+.btn:hover{background:#fff;transform:translateY(-2px)}
+footer{text-align:center;padding:32px 16px 48px;font:400 12px/1.5 'IBM Plex Mono',monospace;letter-spacing:.1em;color:var(--muted)}
+@media(max-width:820px){.contato{grid-template-columns:minmax(0,1fr)}.cta{text-align:center}.links{justify-content:center}}
+</style>
+<section id="contato">
+<div class="contato">
+<div class="zen">
+<img class="px" src="meditando.png" width="40" height="68" alt="Carol em pixel art, sentada de pernas cruzadas meditando, com borboletas voando ao redor">
+<span class="bf" aria-hidden="true"></span>
+<span class="bf" aria-hidden="true"></span>
+<span class="bf" aria-hidden="true"></span>
+</div>
+<div>
+<h2 class="cta">Zero bugs por aqui. Bora conversar?</h2>
+<div class="links">
+<a class="btn" href="https://www.linkedin.com/in/carolgaleski/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LINKEDIN</a>
+<a class="btn" href="https://github.com/carolgaleski" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GITHUB</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<footer>CAROL GALESKI ✦ 2026</footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// competências
+const comp=[
+['Automação',['Robot Framework','Playwright']],
+['API',['Postman','SoapUI']],
+['Linguagens & dados',['SQL','DBeaver','Python']],
+['Gestão de testes',['Jira','Azure DevOps Test Plans','Zephyr']],
+['Metodologias',['Scrum','Kanban']],
+['Produto & processo',['Plano de testes','Análise de requisitos','Critérios de aceite','Histórias de usuário','Prototipação']],
+['IA & infra',['Claude','Docker']]
+];
+document.getElementById('comp').innerHTML=comp.map(([l,t])=>`<div class="row"><div class="lbl">${l}</div><div class="tags">${t.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+// pastas
+const pastas=[
+{n:'01',co:'SIGA · UFPR',role:'Tester de software · bolsista',per:'2022 – 2023',d:'Realização de testes manuais, de regressão e de integração no Portal do Aluno, durante a institucionalização do Sistema de Gestão Acadêmica da UFPR. Atendimento de chamados técnicos em times ágeis.'},
+{n:'02',co:'Prophix Latam',role:'Analista de testes QA Jr',per:'2023 – 2026',d:'Testes manuais e automatizados (Robot Framework) em software corporativo de planejamento financeiro. Testes de API com Postman e SoapUI, gestão no Zephyr e Jira.'},
+{n:'03',co:'Opus Software',role:'Quality Assurance Engineer',per:'2026 – atual',d:'QA, automação e análise de negócios em múltiplos projetos do setor financeiro. Primeira QA de um projeto: estruturei os testes e automatizei do zero com Robot Framework e Playwright.'}
+];
+const fol=document.getElementById('folders');
+fol.innerHTML=pastas.map((p,i)=>`<div class="folder">
+<div class="tab" aria-hidden="true">ARQ. ${p.n}</div><div class="back" aria-hidden="true"></div>
+<div class="paper" id="paper${i}"><div class="lbl">Resumo das atividades</div><p>${p.d}</p></div>
+<button class="front" type="button" aria-expanded="false" aria-controls="paper${i}">
+<span class="lbl">${p.role}</span><span class="co">${p.co}</span>
+<span class="foot"><span class="per">${p.per}</span><span class="lbl">Abrir ↑</span></span>
+</button></div>`).join('');
+fol.addEventListener('click',e=>{
+  const b=e.target.closest('.front'); if(!b) return;
+  const f=b.parentElement, open=!f.classList.contains('open');
+  fol.querySelectorAll('.folder').forEach(x=>{x.classList.remove('open');x.querySelector('.front').setAttribute('aria-expanded','false')});
+  if(open){f.classList.add('open');b.setAttribute('aria-expanded','true')}
+});
+
+// menu ativo
+const links=[...document.querySelectorAll('nav a')];
+const secs=[...document.querySelectorAll('main section')];
+let raf=0;
+function mark(){raf=0;const mid=innerHeight*0.45;let cur='';
+  for(const s of secs){const r=s.getBoundingClientRect();if(r.top<=mid&&r.bottom>mid)cur=s.id}
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))}
+addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(mark)},{passive:true});
+addEventListener('resize',mark);mark();
+
+// animação do computador: ao passar o mouse
+const crt=document.getElementById('crt'), btn=document.getElementById('crtBtn');
+[4,5,6].forEach(n=>{const im=new Image();im.src=`home-${n}.png`});
+let out=false,timer=null,ptr='mouse';
+function go(toOut){
+  if(toOut===out) return; out=toOut; clearTimeout(timer);
+  btn.setAttribute('aria-pressed',out);
+  const frames=out?[5,6]:[5,4];
+  if(reduce){crt.src=`home-${frames[1]}.png`;return}
+  let i=0;const step=()=>{crt.src=`home-${frames[i]}.png`;if(++i<frames.length)timer=setTimeout(step,110)};
+  step();
+}
+btn.addEventListener('pointerenter',e=>{ptr=e.pointerType;if(ptr==='mouse')go(true)});
+btn.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')go(false)});
+btn.addEventListener('click',()=>{if(ptr!=='mouse')go(!out)});
+btn.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(!out)}});
+
+// terminal digitando
+const typed=document.getElementById('typed'), full=typed.textContent;
+if(!reduce){
+  typed.textContent='';
+  let done=false;
+  const termObs=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!done){done=true;let k=0;const t=setInterval(()=>{typed.textContent=full.slice(0,++k);if(k>=full.length)clearInterval(t)},70)}},{threshold:.5});
+  termObs.observe(typed);
+}
+}
+</script>
+</body>
+</html>
