@@ -152,6 +152,26 @@
       nav a:hover {
         color: var(--pink);
       }
+      .lang {
+        font:
+          700 14px/1 Archivo,
+          sans-serif;
+        letter-spacing: 0.06em;
+        color: var(--lilac);
+        background: none;
+        border: 1px solid var(--lilac);
+        border-radius: 999px;
+        padding: 0 16px;
+        min-height: 42px;
+        cursor: pointer;
+        transition:
+          background 0.2s,
+          color 0.2s;
+      }
+      .lang:hover {
+        background: var(--lilac);
+        color: var(--dark);
+      }
       nav a.on {
         background: var(--pink);
         color: var(--dark);
@@ -174,6 +194,22 @@
           font-size: 13px;
           letter-spacing: 0.02em;
         }
+        .lang {
+          font-size: 12px;
+          padding: 0 10px;
+          min-height: 35px;
+          margin-left: 4px;
+        }
+      }
+      @media (max-width: 400px) {
+        nav {
+          padding: 12px 4px;
+        }
+        nav a {
+          padding: 11px 6px;
+          font-size: 12px;
+          letter-spacing: 0;
+        }
       }
     </style>
     <div class="blobs" aria-hidden="true">
@@ -182,11 +218,12 @@
       <span></span>
     </div>
     <header>
-      <nav aria-label="Seções">
-        <a href="#sobre">SOBRE</a>
-        <a href="#experiencia">EXPERIÊNCIA</a>
-        <a href="#projetos">PROJETOS</a>
-        <a href="#contato">CONTATO</a>
+      <nav aria-label="Seções" data-i18n-aria-label="aNav">
+        <a href="#sobre" data-i18n="navSobre">SOBRE</a>
+        <a href="#experiencia" data-i18n="navExp">EXPERIÊNCIA</a>
+        <a href="#projetos" data-i18n="navProj">PROJETOS</a>
+        <a href="#contato" data-i18n="navContato">CONTATO</a>
+        <button class="lang" id="langBtn" type="button" lang="en" aria-label="Switch to English">EN</button>
       </nav>
     </header>
 
@@ -319,13 +356,13 @@
           }
         }
       </style>
-      <section id="home" aria-label="Início">
+      <section id="home" aria-label="Início" data-i18n-aria-label="aHome">
         <div class="hero">
           <button
             class="crt"
             id="crtBtn"
             type="button"
-            aria-label="Fazer a bonequinha sair do computador"
+            aria-label="Fazer a bonequinha sair do computador" data-i18n-aria-label="aCrt"
             aria-pressed="false"
           >
             <img
@@ -334,7 +371,7 @@
               src="home-4.png"
               width="144"
               height="120"
-              alt="Computador retrô em pixel art com a Carol na tela segurando uma lupa e uma joaninha na moldura do monitor."
+              alt="Computador retrô em pixel art com a Carol na tela segurando uma lupa e uma joaninha na moldura do monitor." data-i18n-alt="altCrt"
             />
           </button>
           <div>
@@ -349,7 +386,7 @@
         <div
           class="marquee"
           role="img"
-          aria-label="QA Engineer, Software Test Engineer, Test Automation, API e Manual Testing, Product Mindset"
+          aria-label="QA Engineer, Software Test Engineer, Test Automation, API e Manual Testing, Product Mindset" data-i18n-aria-label="aMarquee"
         >
           <div class="track" aria-hidden="true">
             <span>
@@ -504,12 +541,12 @@
         }
       </style>
       <section id="sobre">
-        <h2 class="sr">Sobre</h2>
+        <h2 data-i18n="sobre" class="sr">Sobre</h2>
         <div class="sobre">
-          <article class="ficha" aria-label="Ficha técnica">
+          <article class="ficha" aria-label="Ficha técnica" data-i18n-aria-label="aFicha">
             <div class="top">
-              <span>FICHA TÉCNICA</span>
-              <span>Nº 0042</span>
+              <span data-i18n="ficha">FICHA TÉCNICA</span>
+              <span data-i18n="fichaNum">Nº 0042</span>
             </div>
             <div class="id">
               <img
@@ -517,58 +554,58 @@
                 src="ficha-3x4.png"
                 width="42"
                 height="56"
-                alt="Foto 3x4 em pixel art da Carol, de óculos e franja"
+                alt="Foto 3x4 em pixel art da Carol, de óculos e franja" data-i18n-alt="altFoto"
               />
               <dl>
                 <div>
-                  <dt>Nome</dt>
+                  <dt data-i18n="nome">Nome</dt>
                   <dd>Carol Galeski</dd>
                 </div>
                 <div>
-                  <dt>Cargo</dt>
+                  <dt data-i18n="cargo">Cargo</dt>
                   <dd>Quality Assurance Engineer</dd>
                 </div>
                 <div>
-                  <dt>Departamento</dt>
-                  <dd>Qualidade de Software</dd>
+                  <dt data-i18n="depto">Departamento</dt>
+                  <dd data-i18n="deptoV">Qualidade de Software</dd>
                 </div>
                 <div>
-                  <dt>Na área desde</dt>
-                  <dd>Maio de 2022</dd>
+                  <dt data-i18n="desde">Na área desde</dt>
+                  <dd data-i18n="desdeV">Maio de 2022</dd>
                 </div>
                 <div>
-                  <dt>Formação</dt>
-                  <dd>ADS · UFPR</dd>
+                  <dt data-i18n="formacao">Formação</dt>
+                  <dd data-i18n="formacaoV">ADS · UFPR</dd>
                 </div>
                 <div>
-                  <dt>Pós</dt>
-                  <dd>MBA Eng. de Software · UTFPR</dd>
+                  <dt data-i18n="pos">Pós</dt>
+                  <dd data-i18n="posV">MBA Eng. de Software · UTFPR</dd>
                 </div>
                 <div>
-                  <dt>Idioma</dt>
-                  <dd>Inglês avançado (C1)</dd>
+                  <dt data-i18n="idioma">Idioma</dt>
+                  <dd data-i18n="idiomaV">Inglês avançado (C1)</dd>
                 </div>
               </dl>
             </div>
             <div class="comp">
-              <h3>COMPETÊNCIAS REGISTRADAS</h3>
+              <h3 data-i18n="competencias">COMPETÊNCIAS REGISTRADAS</h3>
               <div id="comp"></div>
             </div>
           </article>
           <div class="texto">
-            <p>
+            <p data-i18n="bio1">
               Oiê! Meu nome é Carol, sou formada em Análise e Desenvolvimento de Sistemas pela UFPR e faço MBA em
               Engenharia de Software na UTFPR. Trabalho com Qualidade de Software desde 2022.
             </p>
-            <p>
+            <p data-i18n="bio2">
               Meu foco é garantir a qualidade de ponta a ponta: da definição da estratégia de testes até a entrada em
               produção. Hoje atuo em projetos do setor financeiro, com testes de API e automação E2E.
             </p>
-            <p>
+            <p data-i18n="bio3">
               Gosto de estar perto do cliente e do produto: questiono requisitos, escrevo critérios de aceite e penso em
               qualidade antes da primeira linha de código.
             </p>
-            <p class="cotidiano">
+            <p class="cotidiano" data-i18n="cotidiano">
               No meu cotidiano, tenho vivência com testes de API, E2E, regressão, integração, manual, automatizado,
               exploratório e mobile.
             </p>
@@ -733,8 +770,8 @@
       </style>
       <section id="experiencia">
         <div class="headrow">
-          <h2 class="title">Arquivo</h2>
-          <span class="hint">PASSE O MOUSE OU TOQUE PARA ABRIR</span>
+          <h2 data-i18n="arquivo" class="title">Arquivo</h2>
+          <span data-i18n="dica" class="hint">PASSE O MOUSE OU TOQUE PARA ABRIR</span>
         </div>
         <div class="folders" id="folders"></div>
       </section>
@@ -777,8 +814,8 @@
       </style>
       <section id="projetos">
         <div class="headrow">
-          <h2 class="title">Projetos</h2>
-          <span class="hint">EM BREVE</span>
+          <h2 data-i18n="projetos" class="title">Projetos</h2>
+          <span data-i18n="breve" class="hint">EM BREVE</span>
         </div>
         <div class="proj">
           <div class="term">
@@ -943,14 +980,14 @@
               src="meditando.png"
               width="40"
               height="68"
-              alt="Carol em pixel art, sentada de pernas cruzadas meditando, com borboletas voando ao redor"
+              alt="Carol em pixel art, sentada de pernas cruzadas meditando, com borboletas voando ao redor" data-i18n-alt="altZen"
             />
             <span class="bf" aria-hidden="true"></span>
             <span class="bf" aria-hidden="true"></span>
             <span class="bf" aria-hidden="true"></span>
           </div>
           <div>
-            <h2 class="cta">Zero bugs por aqui. Bora conversar?</h2>
+            <h2 data-i18n="cta" class="cta">Zero bugs por aqui. Bora conversar?</h2>
             <div class="links">
               <a class="btn" href="https://www.linkedin.com/in/carolgaleski" target="_blank" rel="noopener">
                 <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
@@ -971,7 +1008,53 @@
       {
         const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-        const comp = [
+        const en = {
+          title: "Carol Galeski · QA Engineer",
+          navSobre: "ABOUT",
+          navExp: "EXPERIENCE",
+          navProj: "PROJECTS",
+          navContato: "CONTACT",
+          sobre: "About",
+          ficha: "EMPLOYEE RECORD",
+          fichaNum: "No. 0042",
+          nome: "Name",
+          cargo: "Role",
+          depto: "Department",
+          deptoV: "Software Quality",
+          desde: "In QA since",
+          desdeV: "May 2022",
+          formacao: "Degree",
+          formacaoV: "Systems Analysis and Development · UFPR",
+          pos: "Postgraduate",
+          posV: "MBA in Software Engineering · UTFPR",
+          idioma: "Language",
+          idiomaV: "Advanced English (C1)",
+          competencias: "SKILLS ON FILE",
+          bio1: "Hi! I'm Carol. I have a degree in Systems Analysis and Development from UFPR and I'm doing an MBA in Software Engineering at UTFPR, both in Brazil. I've been working in Software Quality since 2022.",
+          bio2: "My focus is end-to-end quality, from defining the test strategy to going live in production. I currently work on projects in the financial sector, with API testing and E2E automation.",
+          bio3: "I like being close to the client and the product: I question requirements, write acceptance criteria and think about quality before the first line of code.",
+          cotidiano: "My day-to-day covers API, E2E, regression, integration, manual, automated, exploratory and mobile testing.",
+          arquivo: "Files",
+          dica: "HOVER OR TAP TO OPEN",
+          projetos: "Projects",
+          breve: "COMING SOON",
+          cta: "Zero bugs here. Let's talk?",
+          aNav: "Sections",
+          aHome: "Home",
+          aCrt: "Make the character step out of the computer",
+          aMarquee: "QA Engineer, Software Test Engineer, Test Automation, API and Manual Testing, Product Mindset",
+          aFicha: "Employee record",
+          altCrt: "Retro pixel art computer with Carol on the screen holding a magnifying glass and a ladybug on the monitor frame.",
+          altFoto: "Pixel art ID photo of Carol, with glasses and bangs",
+          altZen: "Pixel art Carol sitting cross-legged and meditating, with butterflies flying around her",
+        };
+
+        const ui = {
+          pt: { tab: "ARQ.", resumo: "Resumo das atividades", abrir: "Abrir ↑", typed: "> projetos em desenvolvimento..." },
+          en: { tab: "FILE", resumo: "What I did", abrir: "Open ↑", typed: "> projects in development..." },
+        };
+
+        const compPt = [
           ["Automação", ["Robot Framework", "Playwright"]],
           ["API", ["Postman", "SoapUI"]],
           ["Linguagens & dados", ["SQL", "DBeaver", "Python"]],
@@ -983,14 +1066,28 @@
           ],
           ["IA & infra", ["Claude", "Docker"]],
         ];
-        document.getElementById("comp").innerHTML = comp.map(([l, t]) => `
-          <div class="row">
-            <div class="lbl">${l}</div>
-            <div class="tags">${t.map((x) => `<span>${x}</span>`).join("")}</div>
-          </div>
-        `).join("");
+        const compEn = [
+          ["Automation", ["Robot Framework", "Playwright"]],
+          ["API", ["Postman", "SoapUI"]],
+          ["Languages & data", ["SQL", "DBeaver", "Python"]],
+          ["Test management", ["Jira", "Azure DevOps Test Plans", "Zephyr"]],
+          ["Methodologies", ["Scrum", "Kanban"]],
+          [
+            "Product & process",
+            ["Test plans", "Requirements analysis", "Acceptance criteria", "User stories", "Prototyping"],
+          ],
+          ["AI & infra", ["Claude", "Docker"]],
+        ];
+        const renderComp = (lang) => {
+          document.getElementById("comp").innerHTML = (lang === "en" ? compEn : compPt).map(([l, t]) => `
+            <div class="row">
+              <div class="lbl">${l}</div>
+              <div class="tags">${t.map((x) => `<span>${x}</span>`).join("")}</div>
+            </div>
+          `).join("");
+        };
 
-        const pastas = [
+        const pastasPt = [
           {
             n: "01",
             co: "SIGA · UFPR",
@@ -1013,25 +1110,50 @@
             d: "Atuo com QA, realizando testes manuais, aplicando automação e análise de negócios em projetos do setor financeiro, em contato direto com o cliente. Fui a primeira QA de um projeto: estruturei os testes e automatizei do zero com Robot Framework e Playwright.",
           },
         ];
+        const pastasEn = [
+          {
+            n: "01",
+            co: "SIGA · UFPR",
+            role: "Software Tester · scholarship",
+            per: "2022 – 2023",
+            d: "Tested the Student Portal during the university-wide rollout of UFPR's Academic Management System, with manual, regression and integration tests. Also handled support tickets, in agile teams.",
+          },
+          {
+            n: "02",
+            co: "Prophix Latam",
+            role: "Junior QA Analyst",
+            per: "2023 – 2026",
+            d: "Tested corporate financial planning software, with manual, automated (Robot Framework) and API tests (Postman and SoapUI). Worked with the product and development teams on prototyping and requirements analysis.",
+          },
+          {
+            n: "03",
+            co: "Opus Software",
+            role: "Quality Assurance Engineer",
+            per: "2026 – present",
+            d: "I do manual testing, automation and business analysis on financial sector projects, in direct contact with the client. I was the first QA on one project: I set up its testing and automated it from scratch with Robot Framework and Playwright.",
+          },
+        ];
         const fol = document.getElementById("folders");
-        fol.innerHTML = pastas.map((p, i) => `
-          <div class="folder">
-            <div class="tab" aria-hidden="true">ARQ. ${p.n}</div>
-            <div class="back" aria-hidden="true"></div>
-            <div class="paper" id="paper${i}">
-              <div class="lbl">Resumo das atividades</div>
-              <p>${p.d}</p>
+        const renderPastas = (lang) => {
+          fol.innerHTML = (lang === "en" ? pastasEn : pastasPt).map((p, i) => `
+            <div class="folder">
+              <div class="tab" aria-hidden="true">${ui[lang].tab} ${p.n}</div>
+              <div class="back" aria-hidden="true"></div>
+              <div class="paper" id="paper${i}">
+                <div class="lbl">${ui[lang].resumo}</div>
+                <p>${p.d}</p>
+              </div>
+              <button class="front" type="button" aria-expanded="false" aria-controls="paper${i}">
+                <span class="lbl">${p.role}</span>
+                <span class="co">${p.co}</span>
+                <span class="foot">
+                  <span class="per">${p.per}</span>
+                  <span class="lbl">${ui[lang].abrir}</span>
+                </span>
+              </button>
             </div>
-            <button class="front" type="button" aria-expanded="false" aria-controls="paper${i}">
-              <span class="lbl">${p.role}</span>
-              <span class="co">${p.co}</span>
-              <span class="foot">
-                <span class="per">${p.per}</span>
-                <span class="lbl">Abrir ↑</span>
-              </span>
-            </button>
-          </div>
-        `).join("");
+          `).join("");
+        };
         fol.addEventListener("click", (e) => {
           const b = e.target.closest(".front");
           if (!b) return;
@@ -1114,19 +1236,20 @@
           }
         });
 
-        const typed = document.getElementById("typed"),
-          full = typed.textContent;
+        const typed = document.getElementById("typed");
+        let full = ui.pt.typed,
+          typing = null;
+        let done = reduce;
         if (!reduce) {
           typed.textContent = "";
-          let done = false;
           const termObs = new IntersectionObserver(
             (es) => {
               if (es[0].isIntersecting && !done) {
                 done = true;
                 let k = 0;
-                const t = setInterval(() => {
+                typing = setInterval(() => {
                   typed.textContent = full.slice(0, ++k);
-                  if (k >= full.length) clearInterval(t);
+                  if (k >= full.length) clearInterval(typing);
                 }, 70);
               }
             },
@@ -1134,6 +1257,48 @@
           );
           termObs.observe(typed);
         }
+
+        const textos = [...document.querySelectorAll("[data-i18n]")];
+        const atributos = ["aria-label", "alt"].flatMap((a) =>
+          [...document.querySelectorAll(`[data-i18n-${a}]`)].map((el) => ({
+            el,
+            a,
+            k: el.getAttribute(`data-i18n-${a}`),
+            pt: el.getAttribute(a),
+          })),
+        );
+        const pt = { title: document.title };
+        textos.forEach((el) => (pt[el.dataset.i18n] = el.textContent.trim().replace(/\s+/g, " ")));
+
+        const langBtn = document.getElementById("langBtn");
+        let idioma = "pt";
+        function setLang(lang) {
+          idioma = lang;
+          const t = lang === "en" ? en : pt;
+          document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+          document.title = t.title;
+          textos.forEach((el) => (el.textContent = t[el.dataset.i18n]));
+          atributos.forEach(({ el, a, k, pt }) => el.setAttribute(a, lang === "en" ? en[k] : pt));
+          renderComp(lang);
+          renderPastas(lang);
+          full = ui[lang].typed;
+          clearInterval(typing);
+          if (done) typed.textContent = full;
+          langBtn.textContent = lang === "en" ? "PT" : "EN";
+          langBtn.lang = lang === "en" ? "pt-BR" : "en";
+          langBtn.setAttribute("aria-label", lang === "en" ? "Mudar para português" : "Switch to English");
+          mark();
+        }
+        langBtn.addEventListener("click", () => {
+          setLang(idioma === "en" ? "pt" : "en");
+          try {
+            const url = new URL(location.href);
+            if (idioma === "en") url.searchParams.set("lang", "en");
+            else url.searchParams.delete("lang");
+            history.replaceState(null, "", url);
+          } catch {}
+        });
+        setLang(new URLSearchParams(location.search).get("lang") === "en" ? "en" : "pt");
       }
     </script>
   </body>
